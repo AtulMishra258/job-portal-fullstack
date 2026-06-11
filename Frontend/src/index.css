@@ -1,0 +1,73 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-primary-600 text-white font-medium
+           hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2
+           transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-white text-gray-700 font-medium
+           border border-gray-300 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-primary-500
+           focus:ring-offset-2 transition-colors duration-150;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-accent-600 text-white font-medium
+           hover:bg-accent-700 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:ring-offset-2
+           transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-2.5 rounded-lg border border-gray-300 bg-white text-gray-900
+           placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-500
+           focus:border-primary-500 transition-colors duration-150;
+  }
+
+  .card {
+    @apply bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md
+           transition-shadow duration-200;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+} */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0b0f1a] text-white font-sans overflow-x-hidden;
+  }
+}
+
+/* reusable UI components */
+@layer components {
+
+  .card {
+    @apply bg-white/5 border border-white/10 rounded-2xl shadow-xl backdrop-blur-2xl;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg bg-black/30 border border-white/10 text-white
+           placeholder-gray-400 focus:outline-none focus:border-cyan-400 transition;
+  }
+
+  .btn-primary {
+    @apply w-full py-3 rounded-lg font-semibold text-white
+           bg-gradient-to-r from-cyan-500 to-purple-600
+           hover:opacity-90 transition;
+  }
+}

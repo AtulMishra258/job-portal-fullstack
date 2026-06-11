@@ -1,0 +1,16 @@
+# Backend
+JobApp/target/
+JobApp/*.log
+
+# Frontend
+JobPortalUI/node_modules/
+JobPortalUI/dist/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
